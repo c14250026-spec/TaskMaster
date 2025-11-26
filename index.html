@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+NZ+Guides&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+NZ&family=Playwrite+US+Trad&display=swap" rel="stylesheet">
+    <title>TaskMaster - Productivity App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">TaskMaster</div>
+        <img src="cherry-svgrepo-com.svg" class="cherry" alt="Hiasan">
+
+        <ul class="nav-links" type="circle">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#features">Fitur</a></li>
+            <li><a href="#demo">Demo</a></li>
+            <li><a href="#footer">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="hero" class="hero">
+        
+        
+        <h1 class="title">Atur Tugasmu Lebih Mudah dengan TaskMaster</h1>
+        <div class="bear-animation">
+            <svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+                <g id="ear-left">
+                    <circle cx="40" cy="50" r="25" fill="#6D4C41"/>
+                    <circle cx="40" cy="50" r="12" fill="#A1887F"/>
+                </g>
+                <g id="ear-right">
+                    <circle cx="160" cy="50" r="25" fill="#6D4C41"/>
+                    <circle cx="160" cy="50" r="12" fill="#A1887F"/>
+                </g>
+                <ellipse cx="100" cy="110" rx="75" ry="65" fill="#795548"/>
+                <g id="snout">
+                    <ellipse cx="100" cy="125" rx="30" ry="22" fill="#D7CCC8"/>
+                    <ellipse cx="100" cy="118" rx="12" ry="8" fill="#3E2723"/>
+                    <path d="M 90 135 Q 100 145 110 135" stroke="#3E2723" stroke-width="3" fill="transparent"/>
+                </g>
+                <!--ini buat mata kiri-->
+                <g class="eye">
+                    <circle cx="70" cy="100" r="12" fill="white"/>
+                    <circle class="pupil" cx="70" cy="100" r="8" fill="black"/>
+                </g>
+                <!--ini buat mata kanan-->
+                <g class="eye">
+                    <circle cx="130" cy="100" r="12" fill="white"/>
+                    <circle class="pupil" cx="130" cy="100" r="8" fill="black"/> <!--Ini buat pupil matanya-->
+                </g>
+                <path d="M 25 150 Q 10 180 0 180 L 200 180 Q 190 180 175 150" fill="#795548" />
+            </svg>
+        </div>
+        <img src="ribbon-svgrepo-com.svg" class="ribbon">
+        <p class="subtitle">Aplikasi manajemen tugas yang cepat, sederhana, dan efisien.</p>
+        <button class="cta"><b>Start Now</b></button>
+        <p></p>
+        <button class="dark-mode-btn" onclick="ubahMode()"><b>🌙 Dark Mode</b></button>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="features">
+        
+
+        <h1>Fitur Unggulan</h1>
+        <div class="feature-container">
+            <div class="card">Cepat</div>
+            <div class="card">Mudah</div>
+            <div class="card">Efisien</div>
+            <div class="card">Gratis</div>
+        </div>
+    </section>
+
+    <!-- DEMO -->
+    <section class="demo" id="demo"> <!--Ini kayak tampilan contohnya gitu(demo)-->
+        <h2 class="judul-demo">Intip Tampilan TaskMaster</h2>
+        
+        <div class="app-preview-container">
+            
+            
+            <div class="fake-ui">
+                <div class="ui-header"> <!--ini bagian atas dari demo--->
+                    <div class="dots">
+                        <span class="dot red"></span> <!--Ini buat kek yang lingkaran" diatasnya-->
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="ui-title">My Daily Tasks 🐻</div>
+                </div>
+
+                <div class="task-list"> <!--ini bagian daftar tugas yang ditengah -->
+                    <div class="task-item checked"> <!--task 1-->
+                        <div class="checkbox">✔</div>
+                        <div class="text">Bikin Website TaskMaster</div>
+                    </div>
+                    <div class="task-item checked"> <!--task 2-->
+                        <div class="checkbox">✔</div>
+                        <div class="text">Kasih animasi Beruang Lucu</div>
+                    </div>
+                    <div class="task-item"> <!--task 3-->
+                        <div class="checkbox"></div>
+                        <div class="text">Presentasi dapet nilai 100</div>
+                    </div>
+                    <div class="task-item"> <!--task 4-->
+                        <div class="checkbox"></div>
+                        <div class="text">Tidur nyenyak malem ini</div>
+                    </div>
+                </div>
+
+                <div class="add-btn">+ Tambah Tugas Baru</div> <!--ini tombol tambah daftar tugasnya-->
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="footer">
+        <p>Dibuat oleh: Jennifer Marcella</p>
+        <p>Instagram: <a href="https://www.instagram.com/jennifermarcella_/" target="_blank">username</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+    
+    <script> /*Ini buat hubungin javascript nya sama yang dark mode*/
+    function ubahMode() {
+        var element = document.body;
+        element.classList.toggle("dark-mode");
+    }
+    </script>
+    
+</body>
+    
+</html>
